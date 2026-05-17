@@ -1,0 +1,75 @@
+.edu-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.edu-icon {
+  width: 52px; height: 52px;
+  background: linear-gradient(135deg, rgba(0,212,255,0.15), rgba(124,58,237,0.15));
+  border: 1px solid rgba(0,212,255,0.2);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.edu-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.edu-school {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+.edu-meta {
+  display: flex; gap: 20px; flex-wrap: wrap;
+}
+.edu-meta span {
+  display: flex; align-items: center; gap: 5px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-family: var(--mono);
+}
+
+.skills-section { }
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.skill-group-header {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 700; font-size: 0.92rem;
+  margin-bottom: 24px; padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.skill-group-header--cyan { color: var(--accent); }
+.skill-group-header--purple { color: #a78bfa; }
+.skill-group-header--green { color: var(--accent3); }
+
+.skill-bars { display: flex; flex-direction: column; gap: 16px; }
+
+.skill-item { }
+.skill-header { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.skill-name { font-size: 0.85rem; font-weight: 500; }
+.skill-pct { font-family: var(--mono); font-size: 0.78rem; }
+.skill-pct--cyan { color: var(--accent); }
+.skill-pct--purple { color: #a78bfa; }
+.skill-pct--green { color: var(--accent3); }
+
+.skill-track {
+  height: 4px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.skill-fill {
+  height: 100%;
+  border-radius: 2px;
+}
+.skill-fill--cyan { background: linear-gradient(90deg, var(--accent2), var(--accent)); }
+.skill-fill--purple { background: linear-gradient(90deg, #4c1d95, #a78bfa); }
+.skill-fill--green { background: linear-gradient(90deg, #065f46, var(--accent3)); }

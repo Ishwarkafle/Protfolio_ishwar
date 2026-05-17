@@ -1,0 +1,102 @@
+.contact-cta {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+.contact-tagline {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.contact-email-hero {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 20px;
+  margin-bottom: 24px;
+}
+.email-text {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+.copy-btn {
+  display: flex; align-items: center; gap: 5px;
+  background: rgba(0,212,255,0.1);
+  border: 1px solid rgba(0,212,255,0.2);
+  color: var(--accent);
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-family: var(--font);
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.copy-btn:hover { background: rgba(0,212,255,0.18); }
+
+.contact-main-btn { margin: 0 auto; display: flex; }
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px;
+}
+.ci-icon {
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  background: rgba(0,212,255,0.08);
+  border: 1px solid rgba(0,212,255,0.15);
+  color: var(--accent);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.ci-label {
+  font-size: 0.72rem;
+  font-family: var(--mono);
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 3px;
+}
+.ci-value {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  transition: color 0.2s;
+}
+a.ci-value:hover { color: var(--accent); }
+.ci-value--plain { font-weight: 400; color: var(--muted); }
+
+.footer {
+  text-align: center;
+  padding: 60px 0 24px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.footer-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+  margin-bottom: 40px;
+}
+.footer-name {
+  color: var(--accent);
+  font-weight: 700;
+}
+.footer-copy {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  opacity: 0.5;
+}
